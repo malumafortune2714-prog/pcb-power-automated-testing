@@ -4,7 +4,7 @@ Python-based automated testing and monitoring system for solar/grid battery PCB 
 Automated test station for a solar charging brick. It drives a Siemens LOGO! PLC over Modbus TCP, switches the power paths through a set of relays, measures voltage and current, and grades each stage as PASS or FAIL. Every run is saved to a CSV file.
 
 -It includes a Graphical Interface for Test Selection
-Setup
+#Setup
 1. Get all files into one folder
 
 Download all 10 files and put them in the same new folder, for example C:\Users\Fortune\Documents\SolarBrickTest.
