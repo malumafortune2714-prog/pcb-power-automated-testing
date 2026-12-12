@@ -39,12 +39,15 @@ Click STOP to end it safely at any time.
 Features
 
 -Full sequence or single test: run every stage in order, or pick one (Solar, Grid, Discharge, Short-circuit).
+
 -Live dashboard: colour-coded voltage, current and power readings (green = pass, amber = settling, red = fail), relay lamps for Q1 to Q8, a sequence timeline and an event log.
+
 -Automatic grading: each stage is checked against voltage, current and power limits after a settling period. A stage needs enough settled samples to pass.
 Safety built in:
 -All coils are switched off before and after every run, even if the program crashes.
 -Relays are switched on and off in  order.
 -Interlock faults
+
 A Stop button aborts safely.
 Communication tolerance: a few Modbus read errors are logged and retried. Too many in a row abort the run.
 CSV logging: every sample is written with timestamp, relay states, readings, result and notes.
